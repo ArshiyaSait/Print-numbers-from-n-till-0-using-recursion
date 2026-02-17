@@ -1,1 +1,18 @@
 # Print-numbers-from-n-till-0-using-recursion
+def print_till_zero(n):
+    if n < 0:
+        return
+    print(n)
+    print_till_zero(n - 1)
+print_till_zero(8)
+
+OUTPUT:
+8
+7
+6
+5
+4
+3
+2
+1
+0
